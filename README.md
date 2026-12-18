@@ -69,7 +69,7 @@ flowchart LR
 ```
 
 **Data flow:**
-1. Browser → `http://192.168.0.250:8095` → Apache (port 80 in container)
+1. Browser → `http://192.0.2.10:8095` → Apache (port 80 in container)
 2. Apache serves Laravel `public/` directory → `index.php` bootstraps app
 3. Laravel connects to MySQL (`lifeos-db:3306`) via env vars
 4. File uploads stored in `/data/attachments` (bind mount → `attachments` volume)
@@ -185,7 +185,7 @@ LIFEOS_API_TOKEN=your-api-token-for-integrations
 LIFEOS_API_ALLOW_SECRET_NOTES=false
 
 # Optional - Proxy/Network
-LIFEOS_TRUSTED_PROXIES=192.168.0.0/16,10.0.0.0/8
+LIFEOS_TRUSTED_PROXIES=192.0.2.11/16,192.0.2.12/8
 LIFEOS_TRUST_PROXY=false
 
 # Optional - Localization
@@ -315,7 +315,7 @@ Mihai Gabriel Laudoiu — mihai@laudoiu.com
 
 ## 📅 Origin & Configuration on This PC
 
-- **Server:** 192.168.0.250 (home lab Ubuntu 24.04)
+- **Server:** 192.0.2.10 (home lab Ubuntu 24.04)
 - **Port:** 8095 (mapped from container port 80)
 - **Database:** MySQL 8.4 in `lifeos-db` container, persistent `mysql` volume
 - **Attachments:** Docker volume `attachments` → `/data/attachments` in container
