@@ -309,7 +309,7 @@ See [LICENSE](LICENSE) for full text. The LifeOS application itself (Edris Ranjb
 
 ## 👤 Contact
 
-Mihai Gabriel Laudoiu — mihai@laudoiu.com
+Mihai Gabriel Laudoiu — github.com/MihaiGabrielLaudoiu
 
 ---
 
